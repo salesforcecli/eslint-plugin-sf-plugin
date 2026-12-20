@@ -1,3 +1,12 @@
+## [3.0.5](https://github.com/salesforcecli/eslint-plugin-sf-plugin/compare/3.0.4...3.0.5) (2026-12-20)
+
+
+### Bug Fixes
+
+* **deps:** bump jws from 3.2.2 to 3.2.3 ([a527bec](https://github.com/salesforcecli/eslint-plugin-sf-plugin/commit/a527bec715b3ea271e20352dfbda763713e2756a))
+
+
+
 ## [3.0.4](https://github.com/salesforcecli/eslint-plugin-sf-plugin/compare/3.0.3...3.0.4) (2026-10-23)
 
 
