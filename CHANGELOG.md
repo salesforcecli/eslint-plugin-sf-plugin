@@ -1,3 +1,12 @@
+## [3.0.6](https://github.com/salesforcecli/eslint-plugin-sf-plugin/compare/3.0.5...3.0.6) (2026-12-20)
+
+
+### Bug Fixes
+
+* **deps:** bump ajv from 6.12.6 to 6.15.0 ([5097080](https://github.com/salesforcecli/eslint-plugin-sf-plugin/commit/50970802ba96f838852880b9b2092b28fb117dd7))
+
+
+
 ## [3.0.5](https://github.com/salesforcecli/eslint-plugin-sf-plugin/compare/3.0.4...3.0.5) (2026-12-20)
 
 
