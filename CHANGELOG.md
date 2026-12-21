@@ -1,3 +1,12 @@
+## [3.0.10](https://github.com/salesforcecli/eslint-plugin-sf-plugin/compare/3.0.9...3.0.10) (2026-12-21)
+
+
+### Bug Fixes
+
+* **deps:** bump flatted from 3.2.9 to 3.6.1 ([2995822](https://github.com/salesforcecli/eslint-plugin-sf-plugin/commit/29958226303d2f30ccd0e921f6ad9bcb0585e1e0))
+
+
+
 ## [3.0.9](https://github.com/salesforcecli/eslint-plugin-sf-plugin/compare/3.0.8...3.0.9) (2026-12-21)
 
 
