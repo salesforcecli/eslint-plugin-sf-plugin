@@ -1,3 +1,12 @@
+## [3.0.9](https://github.com/salesforcecli/eslint-plugin-sf-plugin/compare/3.0.8...3.0.9) (2026-12-21)
+
+
+### Bug Fixes
+
+* **deps:** bump brace-expansion from 1.1.11 to 1.1.22 ([45f2def](https://github.com/salesforcecli/eslint-plugin-sf-plugin/commit/45f2def2d28ee4b34d9fe9edd52c504f3f5f09b4))
+
+
+
 ## [3.0.8](https://github.com/salesforcecli/eslint-plugin-sf-plugin/compare/3.0.7...3.0.8) (2026-12-21)
 
 
