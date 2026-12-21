@@ -1,3 +1,12 @@
+## [3.0.7](https://github.com/salesforcecli/eslint-plugin-sf-plugin/compare/3.0.6...3.0.7) (2026-12-21)
+
+
+### Bug Fixes
+
+* **deps:** bump js-yaml from 3.14.1 to 3.15.3 ([41554a0](https://github.com/salesforcecli/eslint-plugin-sf-plugin/commit/41554a09375178f757955772816342c754a0d86d))
+
+
+
 ## [3.0.6](https://github.com/salesforcecli/eslint-plugin-sf-plugin/compare/3.0.5...3.0.6) (2026-12-20)
 
 
